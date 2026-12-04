@@ -11,6 +11,18 @@ NutriFit AI is an intelligent nutrition tracking application designed for fitnes
 
 ---
 
+## 📸 Screenshots
+
+| Home Dashboard | 1-Tap Daily Foods & Meals |
+| :---: | :---: |
+| ![Home Dashboard](assets/screenshots/home-dashboard.jpg) | ![1-Tap Daily Foods & Meals](assets/screenshots/daily-foods-meals.jpg) |
+
+| Verified Food Discovery | Progress & Analytics |
+| :---: | :---: |
+| ![Verified Food Discovery](assets/screenshots/discover-food.jpg) | ![Progress & Analytics](assets/screenshots/progress-analytics.jpg) |
+
+---
+
 ## 🌟 Key Product Differentiator: Personalized Default Food Quantity System
 
 In conventional calorie tracking applications, logging staple foods requires repetitively searching and typing portions (e.g. typing "2 eggs", "33 g whey", "250 g cooked rice") every single day. 
