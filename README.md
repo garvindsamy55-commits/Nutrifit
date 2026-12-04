@@ -9,10 +9,6 @@
 
 NutriFit AI is an intelligent nutrition tracking application designed for fitness enthusiasts, gym beginners, athletes, and anyone who wants to take control of their daily nutrition. It combines the food discovery experience of modern delivery applications with the fitness analytics of premium health applications.
 
----
-
-## 📸 Screenshots
-
 ### Home Dashboard
 ![Home Dashboard](assets/screenshots/home-dashboard.jpg)
 
