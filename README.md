@@ -1,5 +1,7 @@
 # NutriFit AI – Personalized AI Nutrition Tracking Mobile Application
 
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-VERCEL-00D8FF?style=for-the-badge&logo=vercel&logoColor=white)](https://nutrifit-ai-azure.vercel.app/)
+
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React Native](https://img.shields.io/badge/React_Native-Expo_SDK_52-20232A?style=flat&logo=react&logoColor=61DAFB)](https://expo.dev/)
 [![Supabase](https://img.shields.io/badge/Backend-Supabase_PostgreSQL-3ECF8E?style=flat&logo=supabase&logoColor=white)](https://supabase.com/)
